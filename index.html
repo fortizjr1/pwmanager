@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <h1>Password Generator</h1>
+        
+        <div class="password-display-container">
+            <input type="text" id="passwordDisplay" readonly placeholder="GENERATED PASSWORD">
+            <button id="copyBtn" title="Copy to clipboard">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+            </button>
+        </div>
+
+        <div class="controls">
+            <div class="length-control">
+                <div class="length-label">
+                    <span>LENGTH:</span>
+                    <span id="lengthValue">12</span>
+                </div>
+                <input type="range" id="lengthSlider" min="4" max="50" value="12">
+            </div>
+
+            <div class="settings-section">
+                <div class="section-title">SETTINGS</div>
+                
+                <div class="option-item">
+                    <span>Include Uppercase</span>
+                    <label class="switch">
+                        <input type="checkbox" id="includeUppercase" checked>
+                        <span class="slider round"></span>
+                    </label>
+                </div>
+
+                <div class="option-item">
+                    <span>Include Lowercase</span>
+                    <label class="switch">
+                        <input type="checkbox" id="includeLowercase" checked>
+                        <span class="slider round"></span>
+                    </label>
+                </div>
+
+                <div class="option-item">
+                    <span>Include Numbers</span>
+                    <label class="switch">
+                        <input type="checkbox" id="includeNumbers" checked>
+                        <span class="slider round"></span>
+                    </label>
+                </div>
+
+                <div class="option-item">
+                    <span>Include Symbols</span>
+                    <label class="switch">
+                        <input type="checkbox" id="includeSymbols" checked>
+                        <span class="slider round"></span>
+                    </label>
+                </div>
+            </div>
+
+            <button id="generateBtn">GENERATE PASSWORD</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
